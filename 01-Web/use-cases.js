@@ -15,10 +15,22 @@ export function setupUseCases() {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let trigger;
   let activeIndex = -1;
-  let progress = 0;
+  let targetProgress = 0;
+  let smoothProgress = 0;
+  let lastTick = 0;
   let frame = 0;
   const stops = [.12, .47, .83];
+  const bounds = [[0, .32], [.32, .66], [.66, 1]];
   const stateFor = p => p < .32 ? 0 : p < .66 ? 1 : 2;
+  const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
+
+  function syncBars(p) {
+    progressDots.forEach((dot, i) => {
+      const [start, end] = bounds[i];
+      const local = clamp((p - start) / (end - start), 0, 1);
+      dot.style.setProperty('--fill', local.toFixed(4));
+    });
+  }
 
   function setCurrent(index) {
     if (index === activeIndex) return;
@@ -43,17 +55,39 @@ export function setupUseCases() {
     progressDots.forEach((dot, i) => dot.classList.toggle('is-current', i === index));
   }
 
-  function updateVideo() {
+  function updateVideo(now = performance.now()) {
     frame = 0;
-    // Conserva el destino más reciente mientras el navegador decodifica el anterior.
-    if (video.seeking || video.readyState < 1 || !Number.isFinite(video.duration)) return;
-    const position = reduced.matches ? stops[stateFor(progress)] : progress;
-    const time = Math.min(video.duration - .04, Math.max(0, position * video.duration));
-    if (Math.abs(video.currentTime - time) > .04) video.currentTime = time;
+    const dt = lastTick ? Math.min(.05, (now - lastTick) / 1000) : .016;
+    lastTick = now;
+
+    if (reduced.matches) {
+      smoothProgress = stops[stateFor(targetProgress)];
+    } else {
+      const diff = targetProgress - smoothProgress;
+      // Interpolación suave independiente de los Hz de pantalla para imitar tacto directo.
+      if (Math.abs(diff) < .0008) smoothProgress = targetProgress;
+      else smoothProgress += diff * (1 - Math.exp(-13 * dt));
+    }
+
+    syncBars(smoothProgress);
+
+    if (video.readyState >= 1 && Number.isFinite(video.duration)) {
+      const time = Math.min(video.duration - .04, Math.max(0, smoothProgress * video.duration));
+      if (!video.seeking && Math.abs(video.currentTime - time) > .016) {
+        video.currentTime = time;
+      }
+    }
+
+    const remaining = Math.abs(targetProgress - smoothProgress);
+    if (!reduced.matches && (remaining >= .0008 || video.seeking)) {
+      frame = requestAnimationFrame(updateVideo);
+    } else {
+      lastTick = 0;
+    }
   }
 
-  function queueVideoUpdate(value = progress) {
-    progress = value;
+  function queueVideoUpdate(value = targetProgress) {
+    targetProgress = clamp(value, 0, 1);
     if (!frame) frame = requestAnimationFrame(updateVideo);
   }
 

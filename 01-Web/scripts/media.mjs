@@ -36,9 +36,9 @@ execFileSync('ffmpeg', [
   '-i', join(sources, 'Introducing-the-new-iPhone-Duo.mp4'),
   '-t', '22', '-an',
   '-vf', 'fps=24,crop=640:450:320:125',
-  '-c:v', 'libx264', '-preset', 'medium', '-crf', '23',
-  '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '12',
-  '-keyint_min', '12', '-sc_threshold', '0', '-movflags', '+faststart',
+  '-c:v', 'libx264', '-preset', 'medium', '-tune', 'fastdecode', '-crf', '23',
+  '-profile:v', 'main', '-pix_fmt', 'yuv420p', '-bf', '0', '-g', '2',
+  '-keyint_min', '2', '-sc_threshold', '0', '-movflags', '+faststart',
   usesVideo
 ], { stdio: 'inherit' });
 webp(usesVideo, 'uses-poster.webp', 'scale=640:-2', 88, ['-ss', '0.3']);
