@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#06090d">
+  <meta name="description" content="El futuro se despliega. Una visualización interactiva del iPhone Duo en blanco plata por NachoTechRD.">
+  <title>iPhone Duo — NachoTechRD</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%2306090d'/%3E%3Cpath d='m6 26 10-15h6L12 26zm11 0 10-15h6L23 26z' fill='%23bdddfc'/%3E%3C/svg%3E">
+  <link rel="preload" as="font" type="font/ttf" href="./media/fonts/space-grotesk.ttf" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="%BASE_URL%contacto.js" defer></script>
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+<div class="cursor-aura" aria-hidden="true"></div>
+<aside class="hud-rail" aria-label="Capítulos">
+  <div class="hud-rail-track" aria-hidden="true"><div class="hud-rail-fill"></div></div>
+  <a href="#diseno" data-chapter="0" aria-current="location"><span>01</span><em>Diseño</em></a>
+  <a href="#apertura" data-chapter="1"><span>02</span><em>Apertura</em></a>
+  <a href="#vistas" data-chapter="2"><span>03</span><em>Detalles</em></a>
+  <a href="#camara" data-chapter="3"><span>04</span><em>Óptica</em></a>
+  <a href="#usos" data-chapter="4"><span>05</span><em>Usos</em></a>
+  <a href="#disponibilidad" data-chapter="5"><span>06</span><em>Cierre</em></a>
+</aside>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="#diseno" aria-label="NachoTechRD, inicio"><i class="mark" aria-hidden="true"></i><span>NachoTech<span class="rd">RD</span></span></a>
+  <nav aria-label="Recorrido"><a href="#diseno" aria-current="location">Diseño</a><a href="#apertura">Apertura</a><a href="#vistas">Detalles</a><a href="#usos">Posibilidades</a></nav>
+  <a class="contact header-cta" href="#disponibilidad">Disponibilidad <span aria-hidden="true">↗</span></a>
+  <div class="reading" aria-hidden="true"></div>
+</header>
+<main id="contenido">
+  <section class="sequence" id="diseno" aria-labelledby="titular">
+    <div class="pin">
+      <div class="light" aria-hidden="true"></div>
+      <div class="tech-grid" aria-hidden="true"></div>
+      <div class="volumetric-beam" aria-hidden="true"></div>
+      <div class="scene-meta"><span class="mono signal">Visualización de producto</span><span class="mono chapter"><b>01</b> / 05 <i></i><span id="chapter-label">Presentación</span></span></div>
+      <div class="field" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <svg class="hud-reticle" viewBox="0 0 800 800" aria-hidden="true">
+        <defs>
+          <linearGradient id="hud-arc-grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#60c5ff" stop-opacity=".15"/>
+            <stop offset="50%" stop-color="#bce4ff" stop-opacity=".95"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+          </linearGradient>
+          <radialGradient id="hud-pulse-grad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#7bcaff" stop-opacity=".28"/>
+            <stop offset="60%" stop-color="#4ba0e8" stop-opacity=".06"/>
+            <stop offset="100%" stop-color="#4ba0e8" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle class="hud-pulse-core" cx="400" cy="400" r="240" fill="url(#hud-pulse-grad)"/>
+        <g class="hud-ring-outer">
+          <circle cx="400" cy="400" r="356" fill="none" stroke="#8fc7f5" stroke-opacity=".22" stroke-width="1" stroke-dasharray="3 11"/>
+          <circle cx="400" cy="400" r="326" fill="none" stroke="#b6d8f6" stroke-opacity=".16" stroke-width="1" stroke-dasharray="48 18 6 18"/>
+          <path d="M400 28v18M400 754v18M28 400h18M754 400h18" stroke="#9fd3ff" stroke-opacity=".55" stroke-width="1.3"/>
+        </g>
+        <g class="hud-ring-inner">
+          <circle cx="400" cy="400" r="268" fill="none" stroke="#7eb9eb" stroke-opacity=".24" stroke-width="1" stroke-dasharray="2 16"/>
+          <circle cx="400" cy="400" r="228" fill="none" stroke="#b6d8f6" stroke-opacity=".16" stroke-width="1"/>
+        </g>
+        <circle class="hud-progress-arc" cx="400" cy="400" r="304" fill="none" stroke="url(#hud-arc-grad)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1910" stroke-dashoffset="1910" transform="rotate(-90 400 400)"/>
+        <circle class="hud-shockwave" cx="400" cy="400" r="290" fill="none" stroke="#cde9ff" stroke-width="1.5" opacity="0"/>
+      </svg>
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="hero-title"><h1 id="titular"><span>iPhone</span> <span>Duo</span></h1></div>
+      <div class="stage" aria-hidden="true">
+        <div class="angle">
+          <div class="device">
+            <div class="recording"><canvas hidden></canvas></div>
+            <img class="cutout" src="./media/silueta.webp" alt="" width="590" height="700" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+      <p class="sr">iPhone Duo plegable de acabado blanco plata y pantalla exterior azul.</p>
+      <div class="finish"><i></i><span class="sample"></span><span>Blanco plata</span></div>
+      <div class="side-words" aria-hidden="true"><span>Una nueva</span><em>perspectiva.</em></div>
+      <div class="initial-copy"><span class="mono"><i class="dash"></i>Diseño plegable</span><h2>El futuro se<br><em>despliega.</em></h2></div>
+      <div class="unfold-copy"><h2>Una nueva<br><em>perspectiva.</em></h2><p>Más espacio. Más posibilidades.</p></div>
+      <div class="hero-foot"><div class="chapter-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><a class="discover" href="#apertura">Desliza para descubrir <span aria-hidden="true">↓</span></a></div>
+      <div class="timeline" hidden><span class="mono">Apertura</span><div class="track"><div class="fill"></div></div><output aria-hidden="true">0%</output><span class="mono angle-telemetry" aria-hidden="true"><b id="fold-angle">000°</b> / 180°</span><a class="skip-sequence" href="#vistas">Saltar a las vistas <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="anchor" id="apertura"></div>
+    <div class="static-open"><img src="./media/open.webp" width="960" height="740" alt="iPhone Duo abierto con un paisaje en la pantalla interior"><div><span class="mono">02 / 05 · Apertura</span><h2>Una nueva perspectiva.</h2><p>Más espacio. Más posibilidades.</p></div></div>
+  </section>
+  <section id="vistas" class="details section" aria-labelledby="details-title">
+    <div class="section-top"><span class="mono signal">03 / 05 <i class="sep"></i> El diseño</span><span class="mono">Estudio de forma</span></div>
+    <div class="detail-layout"><div class="detail-text"><h2 id="details-title">Cada detalle<br><em>cuenta.</em></h2><p>Precisión en cada ángulo.</p>
+      <div class="detail-caption"><span class="mono">Vista <b id="view-number">01</b> / 04</span><h3 id="view-label">Doble cámara</h3><p id="view-description">Dos lentes sobre el acabado blanco plata.</p></div>
+      <div class="detail-meters" aria-hidden="true"><i class="is-current"></i><i></i><i></i><i></i></div>
+      <div class="view-controls" hidden><button class="round prev" aria-label="Vista anterior">←</button><button class="round next" aria-label="Vista siguiente">→</button></div>
+    </div><figure class="detail-photo" data-view="0"><div class="photo-inset"><img id="detail-image" src="./media/camara.webp" alt="Detalle del módulo plateado con dos lentes traseras" width="445" height="265" loading="lazy"><span class="detail-light" aria-hidden="true"></span><span class="detail-scan" aria-hidden="true"></span><span class="frame-hud" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>    <figcaption><span class="mono">iPhone Duo</span><span id="hero-caption" aria-live="polite">Doble cámara</span></figcaption></figure></div>
+  </section>
+  <section id="camara" class="camera-study" aria-labelledby="camera-title">
+    <div class="camera-stage">
+      <div class="camera-grid" aria-hidden="true"></div>
+      <div class="camera-kicker"><span class="mono signal">Cada detalle cuenta</span><span class="mono">Cámara trasera <i class="sep"></i> <b id="camera-telemetry">4 CAPAS</b></span></div>
+      <div class="camera-layout">
+        <div class="camera-copy">
+          <h2 id="camera-title">Precisión en <em>cada lente</em></h2>
+          <p><span class="camera-static-copy">Una mirada al interior de la cámara del iPhone Duo.</span><span class="camera-scroll-copy">Desliza para separar las capas de la cámara trasera.</span></p>
+          <div class="camera-hud-specs mono" aria-hidden="true"><span>EJE ÓPTICO</span><i></i><span id="camera-sep-pct">100%</span></div>
+        </div>
+        <figure class="camera-figure">
+          <svg class="optical-study" viewBox="0 0 680 510" role="img" aria-labelledby="optical-title optical-desc">
+            <title id="optical-title">Despiece conceptual de la cámara trasera</title>
+            <desc id="optical-desc">Sobre el módulo blanco plata, una de las dos cámaras se separa en cuatro capas alineadas: lente, óptica, sensor y estructura. La segunda cámara permanece montada.</desc>
+            <defs>
+              <linearGradient id="cam-metal" x1="0" y1=".25" x2="1" y2=".7" gradientUnits="objectBoundingBox">
+                <stop stop-color="#35434f"/><stop offset=".13" stop-color="#d2deea"/><stop offset=".23" stop-color="#667580"/><stop offset=".45" stop-color="#202930"/><stop offset=".74" stop-color="#8999a6"/><stop offset=".86" stop-color="#edf4f7"/><stop offset="1" stop-color="#394650"/>
+              </linearGradient>
+              <linearGradient id="cam-coating" x2=".8" y2="1">
+                <stop stop-color="#a4c4dc"/><stop offset=".18" stop-color="#303e53"/><stop offset=".48" stop-color="#101822"/><stop offset=".72" stop-color="#394352"/><stop offset="1" stop-color="#96bed4"/>
+              </linearGradient>
+              <radialGradient id="cam-glass" cx=".41" cy=".44" r=".65">
+                <stop stop-color="#09121b"/><stop offset=".4" stop-color="#14202e"/><stop offset=".58" stop-color="#253649"/><stop offset=".75" stop-color="#101d2d"/><stop offset=".93" stop-color="#7294ab"/><stop offset="1" stop-color="#d5e6ef"/>
+              </radialGradient>
+              <linearGradient id="cam-silicon" x1="0" y1="1" x2="1" y2="0">
+                <stop stop-color="#a7a078"/><stop offset=".18" stop-color="#5a6676"/><stop offset=".52" stop-color="#56758b"/><stop offset=".8" stop-color="#685e78"/><stop offset="1" stop-color="#c3aaa1"/>
+              </linearGradient>
+              <linearGradient id="cam-laser-grad" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0%" stop-color="#59bfff" stop-opacity="0"/>
+                <stop offset="30%" stop-color="#74cbff" stop-opacity=".75"/>
+                <stop offset="75%" stop-color="#cceeff" stop-opacity=".95"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+              <radialGradient id="cam-aura-grad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#6bc6ff" stop-opacity=".28"/>
+                <stop offset="65%" stop-color="#3f8bc8" stop-opacity=".06"/>
+                <stop offset="100%" stop-color="#3f8bc8" stop-opacity="0"/>
+              </radialGradient>
+              <pattern id="cam-pixels" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M3 0H0V3" stroke="#192637" stroke-width=".5" fill="none"/></pattern>
+              <clipPath id="cam-face"><circle r="62"/></clipPath>
+              <g id="cam-optic">
+                <circle cy="5" r="51" fill="#19242d" stroke="#7a8998" stroke-width="1.5"/>
+                <circle r="51" fill="url(#cam-glass)" stroke="#c5deef" stroke-width="1.3"/>
+                <circle r="42" fill="none" stroke="#6d879a" stroke-opacity=".45"/>
+                <path d="M-44 -17Q-31 -45 2 -46" fill="none" stroke="#d2e9ff" stroke-opacity=".8" stroke-width="2"/>
+              </g>
+            </defs>
+            <g class="camera-product">
+              <image href="./media/trasera.webp" width="550" height="450" transform="matrix(2.4 .596 -.30 1.20 -184 159)"/>
+              <g transform="translate(283 392)">
+                <g class="camera-holo-rings" transform="matrix(.97 .241 -.12 .482 0 0)" aria-hidden="true">
+                  <circle class="camera-aura" r="130" fill="url(#cam-aura-grad)"/>
+                  <circle class="camera-ring-1" r="88" fill="none" stroke="#7ec8ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="4 8"/>
+                  <circle class="camera-ring-2" r="112" fill="none" stroke="#b6d8f6" stroke-opacity=".2" stroke-width="1" stroke-dasharray="22 14"/>
+                </g>
+                <g class="camera-socket" transform="matrix(.97 .241 -.12 .482 0 0)">
+                  <circle r="65" fill="url(#cam-metal)"/><circle r="59" fill="#10141a"/><circle r="50" fill="#070a0e" stroke="#3a444d" stroke-width="2"/>
+                </g>
+                <line class="camera-laser-axis" x1="0" y1="0" x2="72" y2="-302" stroke="url(#cam-laser-grad)" stroke-width="2" stroke-dasharray="315" stroke-dashoffset="0"/>
+                <line class="camera-laser-ticks" x1="0" y1="0" x2="72" y2="-302" stroke="#bfe6ff" stroke-opacity=".4" stroke-width="1" stroke-dasharray="2 10"/>
+                <g class="camera-layer" transform="translate(7 -31)">
+                  <g transform="matrix(.97 .241 -.12 .482 0 0)">
+                    <path fill="#39434c" fill-rule="evenodd" d="M65 6a65 65 0 1 1-130 0 65 65 0 1 1 130 0M48 6a48 48 0 1 0-96 0 48 48 0 1 0 96 0"/>
+                    <path fill="url(#cam-metal)" fill-rule="evenodd" stroke="#a1adb5" stroke-width="1" d="M65 0a65 65 0 1 1-130 0 65 65 0 1 1 130 0M48 0a48 48 0 1 0-96 0 48 48 0 1 0 96 0"/>
+                    <circle r="58" fill="none" stroke="#64717c"/><circle cx="-54" cy="-16" r="2" fill="#273038"/><circle cx="52" cy="19" r="2" fill="#273038"/>
+                  </g>
+                  <g class="camera-callout"><path d="M67 3l25 -15h133"/><circle class="callout-halo" cx="67" cy="3" r="6"/><circle cx="67" cy="3" r="2.2"/><text x="233" y="-6">Estructura</text></g>
+                </g>
+                <g class="camera-layer" transform="translate(23 -96)">
+                  <g transform="matrix(.97 .241 -.12 .482 0 0)">
+                    <rect x="-44" y="-39" width="88" height="84" rx="6" fill="#35414b"/>
+                    <rect x="-44" y="-42" width="88" height="84" rx="6" fill="#182129" stroke="#77838c"/>
+                    <rect x="-32" y="-29" width="64" height="58" rx="1" fill="url(#cam-silicon)" stroke="#b3a99a" stroke-width="1.5"/>
+                    <rect x="-32" y="-29" width="64" height="58" fill="url(#cam-pixels)"/>
+                  </g>
+                  <g class="camera-callout"><path d="M50 1l25 -14h134"/><circle class="callout-halo" cx="50" cy="1" r="6"/><circle cx="50" cy="1" r="2.2"/><text x="217" y="-7">Sensor</text></g>
+                </g>
+                <g class="camera-layer" transform="translate(40 -171)">
+                  <g transform="matrix(.97 .241 -.12 .482 0 0)"><use href="#cam-optic"/></g>
+                  <g transform="translate(3 -12) matrix(.97 .241 -.12 .482 0 0)"><use href="#cam-optic"/></g>
+                  <g class="camera-callout"><path d="M58 -9l22 -14h112"/><circle class="callout-halo" cx="58" cy="-9" r="6"/><circle cx="58" cy="-9" r="2.2"/><text x="200" y="-17">Óptica</text></g>
+                </g>
+                <g class="camera-layer" transform="translate(64 -268)">
+                  <g transform="matrix(.97 .241 -.12 .482 0 0)">
+                    <circle cy="5" r="65" fill="url(#cam-metal)" stroke="#9ba6ae"/>
+                    <circle r="65" fill="url(#cam-coating)" stroke="#d3dfe7" stroke-width="1.5"/>
+                    <image href="./media/camara.webp" x="-190" y="-139" width="469" height="267" preserveAspectRatio="none" clip-path="url(#cam-face)"/>
+                    <path class="camera-glint" d="M-51 -28Q-31 -62 5 -59" fill="none" stroke="#e5f4ff" stroke-width="2"/>
+                  </g>
+                  <g class="camera-callout"><path d="M68 3l21 -15h79"/><circle class="callout-halo" cx="68" cy="3" r="6"/><circle cx="68" cy="3" r="2.2"/><text x="176" y="-6">Lente</text></g>
+                </g>
+              </g>
+            </g>
+          </svg>
+          <figcaption class="mono">Despiece conceptual</figcaption>
+        </figure>
+      </div>
+      <div class="camera-foot"><span class="mono">iPhone Duo <i class="sep"></i> Blanco plata</span><a href="#usos">Seguir a posibilidades <span aria-hidden="true">↓</span></a></div>
+    </div>
+  </section>
+  <section id="usos" class="uses section" aria-labelledby="uses-title">
+    <div class="section-top"><span class="mono signal">04 / 05 <i class="sep"></i> Posibilidades</span><span class="mono">Metraje original · 00:16–00:38</span></div>
+    <div class="uses-scroller">
+      <div class="uses-sticky">
+        <div class="uses-copy">
+          <p class="mono uses-kicker">El interior se adapta a ti</p>
+          <h2 id="uses-title">Una experiencia<br><em>diferente</em></h2>
+          <p class="uses-promise">Más espacio. Más posibilidades.</p>
+          <div class="choices" hidden role="tablist" aria-label="Demostraciones">
+            <button id="cine-tab" role="tab" aria-controls="uses-screen" aria-selected="true">Entretenimiento</button>
+            <button id="trabajo-tab" role="tab" aria-controls="uses-screen" aria-selected="false" tabindex="-1">Productividad</button>
+            <button id="multitarea-tab" role="tab" aria-controls="uses-screen" aria-selected="false" tabindex="-1">Multitarea</button>
+          </div>
+          <p class="uses-current" aria-live="polite">Entretenimiento</p>
+          <div class="uses-progress" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="uses-hint mono">Desliza para explorar</p>
+        </div>
+        <div class="duo-stage" id="uses-screen" data-mode="0" role="tabpanel" aria-labelledby="cine-tab" aria-label="Fragmento real del iPhone Duo, controlado por el desplazamiento">
+          <video class="uses-video" id="uses-video" src="./media/uses-video.mp4" poster="./media/uses-poster.webp" muted playsinline preload="metadata"></video>
+          <span class="uses-video-reflection" aria-hidden="true"></span>
+          <span class="uses-sheen" aria-hidden="true"></span>
+          <span class="frame-hud" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="disponibilidad" class="availability section" aria-labelledby="end-title">
+    <div class="section-top"><span class="mono signal">05 / 05 <i class="sep"></i> Disponibilidad</span><span class="mono">NachoTechRD</span></div>
+    <div class="end-layout"><div class="end-photo"><div class="pearl-rings" aria-hidden="true"><i></i><i></i></div><img src="./media/trasera.webp" width="550" height="450" alt="Vista completa de la parte trasera en blanco plata" loading="lazy"></div><div class="end-text"><p class="mono">iPhone Duo <i class="sep"></i> Edición Blanco Plata</p><h2 id="end-title">Descubre una nueva forma de <em>conectar.</em></h2>
+    <p class="end-sub">Una experiencia visual creada con IA</p>
+    <a class="contact direct" href="#contact-status">Consultar disponibilidad <span aria-hidden="true">↗</span></a><p id="contact-status" tabindex="-1">La consulta por WhatsApp aún no está habilitada.</p></div></div>
+  </section>
+</main>
+<footer><span class="brand"><i class="mark" aria-hidden="true"></i>NachoTechRD</span><p>Visualización educativa independiente generada con IA.</p><a href="#diseno">Volver al inicio ↑</a></footer>
+</body>
+</html>

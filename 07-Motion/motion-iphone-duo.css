@@ -1,0 +1,75 @@
+/* Componentes originales seleccionados de Nacho Content Studio. */
+.iphone-duo-motion {
+  animation-duration: 720ms;
+  animation-timing-function: cubic-bezier(.2, .7, .2, 1);
+  animation-fill-mode: both;
+}
+
+.iphone-duo-motion--title { animation-name: iphone-duo-rise; }
+.iphone-duo-motion--product { animation-name: iphone-duo-product; }
+.iphone-duo-motion--light-sweep { animation-name: iphone-duo-sweep; }
+.iphone-duo-motion--icon { animation-name: iphone-duo-float; }
+.iphone-duo-motion--card { animation-name: iphone-duo-tilt; }
+.iphone-duo-motion--counter { animation-name: iphone-duo-count; }
+.iphone-duo-motion--notification { animation-name: iphone-duo-toast; }
+.iphone-duo-motion--diagram { animation-name: iphone-duo-draw; }
+.iphone-duo-motion--camera { animation-name: iphone-duo-push; }
+.iphone-duo-motion--fade { animation-name: iphone-duo-fade; }
+
+@keyframes iphone-duo-rise {
+  0% { opacity: 0; transform: translateY(24px); }
+  100% { opacity: 1; transform: none; }
+}
+
+@keyframes iphone-duo-product {
+  0% { opacity: 0; transform: translateY(28px) scale(.92); filter: blur(8px); }
+  100% { opacity: 1; transform: none; filter: none; }
+}
+
+@keyframes iphone-duo-sweep {
+  0% { background-position: -150% 0; }
+  100% { background-position: 150% 0; }
+}
+
+@keyframes iphone-duo-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes iphone-duo-tilt {
+  0%, 100% { transform: perspective(500px) rotateY(-5deg); }
+  50% { transform: perspective(500px) rotateY(5deg); }
+}
+
+@keyframes iphone-duo-count {
+  0% { opacity: .3; transform: scale(.8); }
+  70% { transform: scale(1.08); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes iphone-duo-toast {
+  0% { opacity: 0; transform: translateY(14px); }
+  100% { opacity: 1; transform: none; }
+}
+
+@keyframes iphone-duo-draw {
+  0% { clip-path: inset(0 100% 0 0); }
+  100% { clip-path: inset(0); }
+}
+
+@keyframes iphone-duo-push {
+  0% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+@keyframes iphone-duo-fade {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="iphone-duo-motion"] {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
