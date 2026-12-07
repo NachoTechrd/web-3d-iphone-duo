@@ -132,7 +132,13 @@ em{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.
 .section{padding:clamp(40px,6vh,75px) var(--gutter) clamp(52px,7vw,130px);scroll-margin-top:var(--bar)}
 .section-top{border-top:1px solid var(--rule);padding-top:17px}
 .section h2{font-size:clamp(49px,6.7vw,130px)}
-.details{position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 55% at 75% 52%,#16283c 0%,transparent 70%),linear-gradient(180deg,#080d14 0%,#0d1520 52%,#090f17 100%)}
+.details{position:relative;overflow-x:clip;background:radial-gradient(ellipse 60% 55% at 75% 52%,#16283c 0%,transparent 70%),linear-gradient(180deg,#080d14 0%,#0d1520 52%,#090f17 100%)}
+.details-animated{height:280vh;height:280svh;padding:0;scroll-margin-top:0}
+.details-animated .details-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto 1fr;align-items:center;padding:calc(var(--bar) + clamp(18px,3vh,38px)) var(--gutter) clamp(20px,3.2vh,40px)}
+.details-animated .detail-layout{margin-top:0}
+.details-animated .detail-caption{margin-top:clamp(22px,3.5vh,58px)}
+.detail-scroll-hint{display:none;color:#8fa6bc;margin-left:8px;align-self:center}
+.details-animated .detail-scroll-hint{display:inline-flex;align-items:center}
 .camera-study {
   position: relative;
   background: #070b11;
@@ -299,6 +305,11 @@ footer .mark{filter:brightness(.27)}
   .field{inset:calc(var(--bar) + 11vh) var(--gutter) 30vh}
   .initial-copy,.unfold-copy{bottom:13%}.initial-copy h2,.unfold-copy h2{font-size:clamp(42px,8vw,60px)}
   .section-top>.mono:last-child:not(:first-child){letter-spacing:.07em}.detail-layout{grid-template-columns:1fr;gap:28px}.detail-text{position:relative}
+  .details-animated .details-stage{padding:calc(var(--bar) + 14px) var(--gutter) 16px;align-content:space-between}
+  .details-animated .detail-layout{gap:16px}
+  .details-animated .detail-caption{margin-top:16px}
+  .details-animated .photo-inset{height:clamp(200px,33svh,290px)}
+  .details-animated .detail-scroll-hint{display:none}
   .detail-caption{margin-top:28px}.detail-caption p{max-width:70%}.view-controls{position:absolute;bottom:0;right:0}
   .uses-head{align-items:start;flex-direction:column;margin:38px 0 22px}.choices button{font-size:14px}
   .demo{height:290px}.end-layout{grid-template-columns:1fr;gap:8px;margin-top:clamp(20px,5vw,34px);min-height:0}.end-photo{width:min(100%,420px);margin:auto}.end-photo img{transform:scale(1.08)}.end-text{padding-top:2px}.end-text h2{max-width:14ch}

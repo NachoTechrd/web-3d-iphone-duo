@@ -63,6 +63,15 @@ for (const [name,viewport] of [['escritorio',{width:1440,height:900}],['movil',{
     }
     await page.getByRole('button',{name:'Vista anterior'}).click();
     assert.equal(await page.locator('#view-number').innerText(),'04');
+    // Verifica también el cambio automático de vistas con scroll (ida y vuelta)
+    for (const [p, expected] of [[.35,'02'],[.62,'03'],[.92,'04'],[.35,'02'],[0,'01']]) {
+      await page.evaluate(p => {
+        const s = document.querySelector('#vistas');
+        const stage = s.querySelector('.details-stage');
+        scrollTo(0, scrollY + s.getBoundingClientRect().top + p * (s.offsetHeight - stage.offsetHeight));
+      }, p);
+      await page.waitForFunction(n => document.querySelector('#view-number').textContent === n, expected);
+    }
     await page.locator('#usos').evaluate(el => el.scrollIntoView());
     const usesLayout = await page.evaluate(() => {
       const stage = document.querySelector('.duo-stage').getBoundingClientRect();
