@@ -42,6 +42,10 @@ execFileSync('ffmpeg', [
   usesVideo
 ], { stdio: 'inherit' });
 webp(usesVideo, 'uses-poster.webp', 'scale=640:-2', 88, ['-ss', '0.3']);
+mkdirSync(join(media, 'uses-frames'), { recursive: true });
+webp(usesVideo, 'uses-frames/use-%03d.webp', 'fps=6,scale=640:450', 78, [], true);
+const useFrameNames = readdirSync(join(media, 'uses-frames')).filter(name => /^use-\d{3}\.webp$/.test(name)).sort();
+writeFileSync(join(app, 'uses-frames.json'), JSON.stringify({ count: useFrameNames.length, width: 640, height: 450 }) + '\n');
 
 // Conserva la cadencia nativa en la bisagra y espacia el lento acercamiento final.
 const select = "select='eq(n,0)+between(n,19,93)+gte(n,96)*not(mod(n,8))+eq(n,214)',crop=1400:1080,scale=840:648";
